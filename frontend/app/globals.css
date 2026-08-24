@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+/* ── AmEx Official Typography ─────────────────────────────────── */
+@layer base {
+  :root {
+    /* AmEx Brand Colors (Official) */
+    --amex-blue: #006FCF;
+    --amex-navy: #00175A;
+    --amex-blue-dark: #00266B;
+    --amex-blue-light: #E8F0FA;
+    --amex-blue-mid: #CCE0F5;
+    --amex-white: #FFFFFF;
+    --amex-gray-bg: #F7F8FA;
+    --amex-gray-border: #D9D9D6;
+    --amex-gray-text: #53565A;
+    --amex-gray-mid: #97999B;
+    --amex-black: #1A1A1A;
+    --amex-success: #007B5E;
+    --amex-warning: #C25700;
+    --amex-error: #C40000;
+    --amex-gold: #B07D28;
+  }
+
+  html, body {
+    background-color: #F7F8FA;
+    color: #1A1A1A;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+/* ── Custom Scrollbar (subtle, AmEx-neutral) ──────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F8FA;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D9D6;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #97999B;
+}
+
+/* ── AmEx Page Background ────────────────────────────────────── */
+.amex-page-bg {
+  background-color: #F7F8FA;
+}
+
+/* ── AmEx Blue Box Button / Primary ─────────────────────────── */
+.amex-btn-primary {
+  background-color: #006FCF;
+  color: #FFFFFF;
+  border: 2px solid #006FCF;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.amex-btn-primary:hover {
+  background-color: #00266B;
+  border-color: #00266B;
+}
+
+/* ── AmEx Secondary Button ───────────────────────────────────── */
+.amex-btn-secondary {
+  background-color: #FFFFFF;
+  color: #006FCF;
+  border: 2px solid #006FCF;
+  font-weight: 700;
+  transition: background-color 0.2s, color 0.2s;
+}
+.amex-btn-secondary:hover {
+  background-color: #E8F0FA;
+}
+
+/* ── AmEx Card (White Surface) ───────────────────────────────── */
+.amex-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D9D9D6;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+/* ── AmEx Card Hover ─────────────────────────────────────────── */
+.amex-card-hover:hover {
+  border-color: #006FCF;
+  box-shadow: 0 2px 12px rgba(0, 111, 207, 0.18);
+}
+
+/* ── AmEx Blue Header/Nav ────────────────────────────────────── */
+.amex-header {
+  background-color: #006FCF;
+  color: #FFFFFF;
+}
+
+/* ── AmEx Navy Panel ─────────────────────────────────────────── */
+.amex-navy-panel {
+  background-color: #00175A;
+  color: #FFFFFF;
+}
+
+/* ── AmEx Blue Strip / Accent Bar ───────────────────────────── */
+.amex-blue-strip {
+  background-color: #E8F0FA;
+  border-left: 4px solid #006FCF;
+}
+
+/* ── AmEx Platinum Metal Card Graphic ────────────────────────── */
+.amex-plat-card {
+  background: linear-gradient(135deg, #8E9093 0%, #D0D3D4 35%, #EEEEEE 50%, #C8C9C7 70%, #8E9093 100%);
+  border: 1px solid #B0B2B5;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.5);
+}
+
+/* ── AmEx Blue Badge ─────────────────────────────────────────── */
+.amex-badge-blue {
+  background-color: #006FCF;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+/* ── AmEx Gold Badge ─────────────────────────────────────────── */
+.amex-badge-gold {
+  background-color: #F5EDD0;
+  color: #7A5C1E;
+  border: 1px solid #C9A84C;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+/* ── AmEx Success / Emerald ──────────────────────────────────── */
+.amex-success-pill {
+  background-color: #E6F4F0;
+  color: #007B5E;
+  border: 1px solid #B2DECE;
+}
+
+/* ── AmEx Warning ────────────────────────────────────────────── */
+.amex-warning-pill {
+  background-color: #FFF3E6;
+  color: #C25700;
+  border: 1px solid #FBBF7A;
+}
+
+/* ── AmEx Error ──────────────────────────────────────────────── */
+.amex-error-pill {
+  background-color: #FFECEC;
+  color: #C40000;
+  border: 1px solid #F4AAAA;
+}
+
+/* ── AmEx Subtle Divider ─────────────────────────────────────── */
+.amex-divider {
+  border-color: #D9D9D6;
+}
+
+/* ── AmEx Agent Terminal (dark pane, command center only) ────── */
+.amex-terminal {
+  background-color: #00175A;
+  color: #FFFFFF;
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* ── AmEx Blue Light Background Strip ───────────────────────── */
+.amex-light-blue-bg {
+  background-color: #E8F0FA;
+}
+
+/* ── Animations ──────────────────────────────────────────────── */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes amexPulseBlue {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 111, 207, 0.3); }
+  50% { box-shadow: 0 0 0 8px rgba(0, 111, 207, 0); }
+}
